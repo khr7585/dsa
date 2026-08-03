@@ -1,5 +1,6 @@
-age=int(input("enter a age:"))
-if age>=18:
-    print("person is eligible to vote")
-else:
-    print("person is not eligible to vote")
+name="hemanth"
+vowels=0
+for i in name:
+    if i in "aeiouAEIOU":
+        vowels=vowels+1
+print(vowels)
