@@ -67,10 +67,10 @@
 # print(len(numbers))
 
 # 7.DICTIONARIES(HASH MAPS)- a dictionary key value pairs.
-student={
-    "name":"hemanth",
-    "age":22
-}
+# student={
+#     "name":"hemanth",
+#     "age":22
+# }
 
 #access value
 # print(student["name"])
